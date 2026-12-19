@@ -5,8 +5,6 @@
 ## 中文
 
 > **AI 开发声明：本项目全部代码由 AI 开发，使用前请自行审阅。**
->
-> **英文版说明：** 英文面板 `AMLLyricPanel.en.jsx` 由 AI 翻译，本页英文部分同样是中文部分的 AI 翻译；中文为原文。如译文有歧义，以中文版为准。
 
 一个 After Effects 的 ScriptUI 歌词动画面板：导入歌词后，按 AMLL / Apple Music 风格生成可编辑的 AE 歌词图层与关键帧。
 
@@ -43,13 +41,13 @@ TTML、LRC、增强 LRC（A2）、SPL、SRT、WebVTT、ASS / SSA、YRC、明文 
 
 ### 声明
 
-本项目是独立项目，与 AMLL 项目及其维护者无隶属、合作或背书关系。第三方来源与许可见 [第三方声明](THIRD_PARTY_NOTICES.md)（同页提供英文）。
+本项目是独立项目，与 AMLL 项目及其维护者无隶属、合作或背书关系。第三方来源与许可见 [第三方声明](THIRD_PARTY_NOTICES.md)。
 
 ## English
 
 > **AI development notice:** All code in this project was developed by AI. Review it before use.
 >
-> **AI translation notice:** The English panel `AMLLyricPanel.en.jsx` is an AI translation of the Chinese edition. The English section on this page is also an AI translation of the Chinese section. The Chinese text is the source text. If anything is ambiguous or inconsistent, the Chinese section prevails.
+> **AI translation notice:** The English panel `AMLLyricPanel.en.jsx` is an AI translation of the Chinese edition. The English section on this page is also an AI translation of the Chinese section.
 
 An After Effects ScriptUI lyric animation panel: import lyrics, then generate editable AE lyric layers and keyframes in the AMLL / Apple Music style.
 
@@ -82,8 +80,8 @@ Formats are detected automatically from file content and extension. Only plainte
 - `AMLLyricPanel.en.jsx`: English-edition plugin (AI translation; a separate single file with the same functionality as the Chinese edition)
 - `README.md`: Bilingual documentation (Chinese and English are shown together on this page; the English section is an AI translation)
 - `LICENSE`: AGPL-3.0-only
-- `THIRD_PARTY_NOTICES.md`: Bilingual third-party sources and licenses (both languages are shown on the same page; the English explanatory text is an AI translation, while the MIT license text is reproduced verbatim)
+- `THIRD_PARTY_NOTICES.md`: Bilingual third-party sources and licenses
 
 ### Notices
 
-This is an independent project and is not affiliated with, partnered with, or endorsed by the AMLL project or its maintainers. For third-party sources and licenses, see [Third-Party Notices](THIRD_PARTY_NOTICES.md) (Chinese and English are shown together on that page).
+This is an independent project and is not affiliated with, partnered with, or endorsed by the AMLL project or its maintainers. For third-party sources and licenses, see [Third-Party Notices](THIRD_PARTY_NOTICES.md) .
